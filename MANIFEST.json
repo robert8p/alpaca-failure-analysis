@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "files": [
     {
       "path": ".gitignore",
@@ -126,5 +126,6 @@
       "bytes": 3298,
       "sha256": "16d5702cae5821e3d5ca82a677caed86ac3a7d946a8db46df94fc7408f1183cb"
     }
-  ]
+  ],
+  "notes": "Render stability hotfix: Python 3.12 pin, no optional HTTP health check, Streamlit watcher disabled, pandas warning fixed."
 }

@@ -110,9 +110,14 @@ def prepare_history(raw: pd.DataFrame, config: AnalysisConfig) -> pd.DataFrame:
     source_attrs = dict(raw.attrs)
     df = raw.copy()
     df.attrs.update(source_attrs)
-    for col in NUMERIC_COLUMNS:
-        if col in df.columns:
-            df[col] = pd.to_numeric(df[col], errors="coerce")
+    numeric_updates = {
+        col: pd.to_numeric(df.loc[:, col], errors="coerce")
+        for col in NUMERIC_COLUMNS
+        if col in df.columns
+    }
+    if numeric_updates:
+        df = df.assign(**numeric_updates)
+        df.attrs.update(source_attrs)
 
     df["trade_date"] = pd.to_datetime(df["trade_date"], errors="coerce").dt.date
     df["scan_type"] = df["scan_type"].astype(str).str.strip().str.lower()

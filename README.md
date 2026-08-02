@@ -1,4 +1,4 @@
-# Alpaca Failure Analysis Workbench v0.1.0
+# Alpaca Failure Analysis Workbench v0.1.1
 
 A standalone, loser-first research application for Alpaca live-signal-history exports.
 
