@@ -5,9 +5,12 @@ services:
     plan: starter
     buildCommand: pip install --upgrade pip && pip install -r requirements.txt
     startCommand: streamlit run app.py --server.address 0.0.0.0 --server.port $PORT --server.headless true --server.fileWatcherType none --browser.gatherUsageStats false
-    autoDeploy: true
+    healthCheckPath: /_stcore/health
+    autoDeploy: false
     envVars:
       - key: PYTHON_VERSION
         value: 3.12.11
       - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: PYTHONFAULTHANDLER
         value: "1"
