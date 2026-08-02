@@ -1,0 +1,15 @@
+{
+  "rows": 904,
+  "source_export_rows": 1000,
+  "completed_rows": 869,
+  "failed_rows": 35,
+  "trading_days": 3,
+  "possible_export_cap": true,
+  "warnings": [
+    "The source export contains exactly 1,000 rows, which may indicate an export limit.",
+    "The likely truncated tail segment was excluded from analysis: 2026-07-29 preopen (96 exported rows).",
+    "35 rows are not completed and are excluded from outcome calculations.",
+    "The export contains maximum gain and maximum drawdown, but not their time order. A row that touched both target and stop cannot be labelled target-before-stop without minute-level paths.",
+    "Bid/ask spread, depth, VWAP, relative volume, float, market cap and news fields are absent. This version identifies associations, not complete causal explanations."
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 51,
+      "sha256": "18c82fc0566bb4e1697f4bbdfb00404f7213c2b07c38782b7d805ad29aaed262"
+    },
+    {
+      "path": "CURRENT_FINDINGS.md",
+      "bytes": 3817,
+      "sha256": "b8ec1d3d3ec055ec0ea0464d84825e65d08de8e355650a1617ed12d43ef35ac1"
+    },
+    {
+      "path": "DATA_REQUIREMENTS.md",
+      "bytes": 996,
+      "sha256": "cd35877b32c6945bfc87b98693a71011505b927625638a135573f755b2c63ea1"
+    },
+    {
+      "path": "DEPLOYMENT.md",
+      "bytes": 725,
+      "sha256": "d3600ab8981d3aa5c9850e65d693097e129a13e62ef3d9deffdbc1eb287de4cd"
+    },
+    {
+      "path": "Dockerfile",
+      "bytes": 251,
+      "sha256": "1b5529cddff737528e47159bf4076a664524c47ab688c95dbd0c6bce72d0b6f3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1461,
+      "sha256": "e758d31d730eb80b3e5d7e2445945a2348b5a1974ca156f9ffa2748ef6c395b0"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67"
+    },
+    {
+      "path": "app.py",
+      "bytes": 12371,
+      "sha256": "184473bf052dd2241869c0e9e78f12ed8d5e5c452440a64fc7283a02cde68f88"
+    },
+    {
+      "path": "data/alpaca_live_signal_history.csv",
+      "bytes": 294026,
+      "sha256": "eba56ca6330699d331f936648cadc7ac6cf0db38607c995800ba6c53c4a0ec66"
+    },
+    {
+      "path": "failure_analysis.py",
+      "bytes": 22090,
+      "sha256": "e0630cd6748745fd27a4f701c7e1e61569c3efd5c163cd6ce2fd4030836432ec"
+    },
+    {
+      "path": "output/analysis_config.json",
+      "bytes": 146,
+      "sha256": "aff9b1c73bf70be2c5e34c3ad442780d5f6dc23073ba8a5f83002f41b09f34e7"
+    },
+    {
+      "path": "output/candidate_exclusion_rules.csv",
+      "bytes": 22895,
+      "sha256": "5275ec6430c9dcc81f001aca2c64004e59767d8e9d97d9e8da3173b6f8fd3d5c"
+    },
+    {
+      "path": "output/classified_alerts.csv",
+      "bytes": 439988,
+      "sha256": "2bcfb87c0b1a92160866d6c01b6b0ef3367e18c697064cd2e1032688b400c2c3"
+    },
+    {
+      "path": "output/data_quality.json",
+      "bytes": 805,
+      "sha256": "4b7b9383d3596083382071c1d18c9235a7d2eae8d5a477a67b5a692c742ff6c1"
+    },
+    {
+      "path": "output/failure_analysis_report.md",
+      "bytes": 16233,
+      "sha256": "c2ebe6c21f39b84e53a8efc53f45f02270e24a9eb839681b0f26fe296bd56f8f"
+    },
+    {
+      "path": "output/failure_classes.csv",
+      "bytes": 627,
+      "sha256": "876a3a5c70b775d5f463d9331fcf320be7f71b4e70916a97a9abb485f166c2f2"
+    },
+    {
+      "path": "output/headline_performance.csv",
+      "bytes": 657,
+      "sha256": "6c6527e9419669cf022e0df0255d9962bb8e74d6488031a1a1336307bcfcd1ef"
+    },
+    {
+      "path": "output/price_segments.csv",
+      "bytes": 2720,
+      "sha256": "ea85683c1bbed4384748bc9d8f033ecf0b46dd9dc4eb764d51c2f9415d3aabe1"
+    },
+    {
+      "path": "output/rank_segments.csv",
+      "bytes": 2417,
+      "sha256": "8d7aa7a6921c62da0cd19e2bf120c002c52911896d7b71dcf107b5e218aa8157"
+    },
+    {
+      "path": "output/trajectory_5m.csv",
+      "bytes": 2659,
+      "sha256": "0457a86ea34b84915b3d5b4130eef64eb4e94fb52feb69c32cf6fbfe69447f5e"
+    },
+    {
+      "path": "render.yaml",
+      "bytes": 311,
+      "sha256": "44cdfe30594064bf5ca08bf4912c28a544e2c82a57787e7bdd4114a979d55c91"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 89,
+      "sha256": "aabaa5358b7cbe750f38dc093201857475ec17a008682514972e2981a49621c9"
+    },
+    {
+      "path": "scripts/run_analysis.py",
+      "bytes": 1870,
+      "sha256": "5ea3a0ebf2bef435715b57d2a96e9e179d29e2915f16168be4e828dbc7998f34"
+    },
+    {
+      "path": "supabase/failure_feature_capture.sql",
+      "bytes": 2132,
+      "sha256": "65a252275a62110d594fbca2c7776da4d143048ac4d58e39e33c22b2ea195c5b"
+    },
+    {
+      "path": "tests/test_failure_analysis.py",
+      "bytes": 3298,
+      "sha256": "16d5702cae5821e3d5ca82a677caed86ac3a7d946a8db46df94fc7408f1183cb"
+    }
+  ]
+}

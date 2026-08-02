@@ -1,0 +1,11 @@
+scan_type,failure_class,rows,total,pct
+midday,insufficient_continuation,173,388,44.58762886597938
+midday,target_sustained_to_close,102,388,26.288659793814436
+midday,no_economic_continuation,42,388,10.824742268041238
+midday,target_available_not_sustained,39,388,10.051546391752577
+midday,spike_then_reversal,32,388,8.24742268041237
+preopen,target_sustained_to_close,177,481,36.7983367983368
+preopen,spike_then_reversal,140,481,29.10602910602911
+preopen,insufficient_continuation,89,481,18.503118503118504
+preopen,target_available_not_sustained,38,481,7.900207900207901
+preopen,no_economic_continuation,37,481,7.6923076923076925
